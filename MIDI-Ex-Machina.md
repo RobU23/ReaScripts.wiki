@@ -42,7 +42,7 @@ I highly recommend the [ReaPack](https://reapack.com/) method though.  It makes 
   * Accent/Velocity randomisation
   * Pass-thru to Note Randomizer
 
-### In progress
+### Work In progress
 Save script state to the Reaper project file.  At present, closing the script resets everything back to the defaults.  However, it's quite resilient, you can switch between MIDI items without closing the script.
 
 ### Planned features
@@ -59,3 +59,7 @@ The scripts behaviour is undefined if the MIDI item is not exactly a multiple of
 
 1/32 note generation is of dubious usefulness at the moment...
 
+### Credits
+ * The GUI is a fork of [Eugen2771](https://github.com/EUGEN27771)'s superb Lua GUI Template for Reaper. 
+ * The Persistence library is provided by [Gerhard Roethlin](https://the-color-black.net/blog/LuaTablePersistence)
+ * The Bjorklund library provided by https://codegists.com/snippet/lua/bjorklundlua_ptrv_lua
