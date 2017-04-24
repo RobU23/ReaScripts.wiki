@@ -4,8 +4,11 @@ Written mainly for personal use, I decided to release it into the wild in the ho
 
 MIDI Note Randomiser has been retired, so if you used it then I'd advise switching to the new version.  It implements all the old functionality, and adds some new features.
 
+Screenshots
+Coming soon...
+
 Features
-ToDo...
+To Do...
 
 Work in progress:
 Save script state to the Reaper project file.  At present, closing the script resets everything back to the defaults.
