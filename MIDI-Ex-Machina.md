@@ -5,21 +5,50 @@ Written mainly for personal use, I decided to release it into the wild in the ho
 
 MIDI Note Randomiser has been retired, so if you used it then I'd advise switching to the new version.  It implements all the old functionality, and adds some new features.
 
+If you use ReaPack, the URL to import is: `https://github.com/RobU23/ReaScripts/raw/release/index.xml`
+
 ### Screenshots
 ![MIDI Note Randomiser](http://stash.reaper.fm/30594/Note%20Randomiser%20-%20RobU%20_%20MIDI%20Ex%20Machina%20-%20v1.2.1.png)
 ![Monophonic Sequencer](http://stash.reaper.fm/30595/Sequencer%20-%20RobU%20_%20MIDI%20Ex%20Machina%20-%20v1.2.1.png)
 
-![Euclidean Generator](http://stash.reaper.fm/30596/Euclidean%20Generator%20-%20RobU%20_%20MIDI%20Ex%20Machina%20-%20v1.2.1.png) in progress
+![Euclidean Generator](http://stash.reaper.fm/30596/Euclidean%20Generator%20-%20RobU%20_%20MIDI%20Ex%20Machina%20-%20v1.2.1.png)
 
-### To do...
+### Features
+* Note Randomiser
+* * Scale based randomisation (including chromatic)
+* * Scale note probability sliders
+* * Special 'Permute' scale for randomising only selected note values
+* * Force first note to scale root
+* * Randomise all or selected notes (even if using Permute)
+* * Octave doubler with probability slider
+* Sequencer
+* * Monophonic randomising note generator
+* * Preferred grid size selector
+* * Grid size probability sliders
+* * Accent/Velocity randomisation
+* * Legato randomisation
+* * Force first grid slot to contain a note
+* * Pass-thru to Note Randomiser
+* Euclidean Generator
+* * Bjorklund algorithm
+* * Preferred grid size selector
+* * Slider for Pulses, Slots, and Rotation
+* * Accent/Velocity randomisation
+* * Pass-thru to Note Randomiser
+
+### In progress
 Save script state to the Reaper project file.  At present, closing the script resets everything back to the defaults.
 
 ### Planned features
 * Sequencer/Randomiser 'Repeat' function (repeat a section of a sequence x number of times)
 * Arpeggiator
+* Triplets
 * Loading of ZMod ReaScales
 * Load/Save script state between Reaper projects
 
 ### Known Issues
 The scripts behaviour is undefined if the MIDI item is not exactly a multiple of the current grid size. If you see any weirdness, check the length of the item first and glue it if necessary.
+
+1/32 note generation is of dubious usefulness at the moment...
+
 
