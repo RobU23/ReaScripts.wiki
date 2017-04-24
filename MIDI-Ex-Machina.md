@@ -6,12 +6,12 @@ Written mainly for personal use, I decided to release it into the wild in the ho
 MIDI Note Randomiser has been retired, so if you used it then I'd advise switching to the new version.  It implements all the old functionality, and adds some new features.
 
 ### Screenshots
-Coming soon...
+![MIDI Note Randomiser](http://stash.reaper.fm/30594/Note%20Randomiser%20-%20RobU%20_%20MIDI%20Ex%20Machina%20-%20v1.2.1.png)
+![Monophonic Sequencer](http://stash.reaper.fm/30595/Sequencer%20-%20RobU%20_%20MIDI%20Ex%20Machina%20-%20v1.2.1.png)
 
-### Features
-To Do...
+![Euclidean Generator](http://stash.reaper.fm/30596/Euclidean%20Generator%20-%20RobU%20_%20MIDI%20Ex%20Machina%20-%20v1.2.1.png) in progress
 
-### Work in progress
+### To do...
 Save script state to the Reaper project file.  At present, closing the script resets everything back to the defaults.
 
 ### Planned features
