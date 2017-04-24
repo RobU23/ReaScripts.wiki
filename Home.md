@@ -1,3 +1,3 @@
-### Welcome to RobU's ReaScripts wiki
+### RobU's ReaScripts Wiki Index
 
 [MIDI Ex Machina](https://github.com/RobU23/ReaScripts/wiki/MIDI-Ex-Machina)
