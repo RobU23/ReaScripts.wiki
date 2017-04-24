@@ -5,9 +5,13 @@ Written mainly for personal use, I decided to release it into the wild in the ho
 
 MIDI Note Randomiser has been retired, so if you used it then I'd advise switching to the new version.  It implements all the old functionality, and adds some new features.
 
-If you use ReaPack, the URL to import is: 
+If you use [ReaPack](https://reapack.com/), the URL to import is: 
 
 `   https://github.com/RobU23/ReaScripts/raw/release/index.xml `
+
+If for some reason you decide not to use ReaPack; Go to this repository's 'Release' branch, download all files, copy them to your scripts directory, and then Load 'RobU - MIDI Ex Machina.lua' from the Action List in the MIDI Editor.  
+
+I highly recommend the [ReaPack](https://reapack.com/) method though.  It makes script management easy, you're always up to date with the latest script versions, and there is are a ridiculous amount fantastic scripts available.
 
 ### Screenshots
 ![MIDI Note Randomiser](http://stash.reaper.fm/30594/Note%20Randomiser%20-%20RobU%20_%20MIDI%20Ex%20Machina%20-%20v1.2.1.png)
