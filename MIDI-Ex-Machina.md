@@ -51,6 +51,7 @@ Save script state to the Reaper project file.  At present, closing the script re
 * Arpeggiator (current scale - Up, Down, UpDown, DownUp)
 * Presets for the Euclidean generator
 * Load/Save script state between Reaper projects
+* 'Shift' sequences left/right within item (wrapped) by grid length
 * Triplets
 * Loading of ZMod ReaScales
 
