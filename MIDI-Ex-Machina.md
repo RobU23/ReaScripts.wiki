@@ -43,7 +43,7 @@ I highly recommend the [ReaPack](https://reapack.com/) method though.  It makes 
   * Pass-thru to Note Randomizer
 
 ### Work In progress
-Save script state to the Reaper project file.  At present, only the scale, octave, and key, and the options for randomizer, sequencer, and euclidean generator are saved within the project. Closing the script reset the probability sliders back to the defaults.  However, it's quite resilient, and you can switch between MIDI items without closing the script. Slider state saving will be added shortly.
+Save script state to the Reaper project file.  At present, only the scale, octave, and key, and the options for randomizer, sequencer, and euclidean generator are saved within the project. Closing the script resets all the probability sliders back to the defaults.  However, it's quite resilient, and you can switch between MIDI items without closing the script. Slider state saving will be added shortly.
 
 ### Planned features
 * Sequence Repeat (repeat a section of a sequence x number of times)
