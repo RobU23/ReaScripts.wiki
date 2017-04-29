@@ -43,14 +43,14 @@ I highly recommend the [ReaPack](https://reapack.com/) method though.  It makes 
   * Pass-thru to Note Randomizer
 
 ### Work In progress
-Save script state to the Reaper project file.  At present, closing the script resets everything back to the defaults.  However, it's quite resilient, you can switch between MIDI items without closing the script.
+Save script state to the Reaper project file.  At present, only the scale, octave, and key, and the options for randomizer, sequencer, and euclidean generator are saved within the project. Closing the script reset the probability sliders back to the defaults.  However, it's quite resilient, and you can switch between MIDI items without closing the script. Slider state saving will be added shortly.
 
 ### Planned features
 * Sequence Repeat (repeat a section of a sequence x number of times)
 * Note Randomizer Repeat (repeat a section of randomized notes x number of times)
 * Arpeggiator (current scale - Up, Down, UpDown, DownUp)
 * Presets for the Euclidean generator
-* Load/Save script state between Reaper projects
+* Load/Save script state between Reaper projects (in progress...)
 * 'Shift' sequences left/right within item (wrapped) by grid length
 * Triplets
 * Loading of ZMod ReaScales
@@ -58,9 +58,10 @@ Save script state to the Reaper project file.  At present, closing the script re
 ### Known Issues
 The scripts behaviour is undefined if the MIDI item is not exactly a multiple of the current grid size. If you see any weirdness, check the length of the item first and glue it if necessary.
 
-1/32 note generation is of dubious usefulness at the moment...
+It does not like Ghost/Pooled MIDI items...
 
 ### Credits
  * The GUI is a fork of [Eugen2771](https://github.com/EUGEN27771)'s superb Lua GUI Template for Reaper. 
- * The Persistence library is provided by [Gerhard Roethlin](https://the-color-black.net/blog/LuaTablePersistence)
- * The Bjorklund library provided by https://codegists.com/snippet/lua/bjorklundlua_ptrv_lua
+ * Persistence library by [Gerhard Roethlin](https://the-color-black.net/blog/LuaTablePersistence)
+ * Bjorklund library from https://codegists.com/snippet/lua/bjorklundlua_ptrv_lua
+ * Pickle table serialisation by [Steve Dekorte](http://lua-users.org/wiki/PickleTable)
