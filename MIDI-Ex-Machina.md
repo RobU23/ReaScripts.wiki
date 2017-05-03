@@ -43,7 +43,7 @@ I highly recommend the [ReaPack](https://reapack.com/) method though.  It makes 
   * Pass-thru to Note Randomizer
 
 ### Work In progress
-Save script state to the Reaper project file.  At present, only the scale, octave, and key, and the options for randomizer, sequencer, and euclidean generator are saved within the project. Closing the script resets all the probability sliders back to the defaults.  However, it's quite resilient, and you can switch between MIDI items without closing the script. Slider state saving will be added shortly.
+Save script state to the Reaper project file.  At present, only the scale, octave, and key, the options for randomizer, sequencer, and euclidean generator, the note and euclidean sliders are saved within the project. Closing the script resets the sequencer, velocity, accent, and legato probability sliders back to the defaults.  However, it's quite resilient, and you can switch between MIDI items without closing the script. The remaining state saving will be added shortly.
 
 ### Planned features
 * Sequence Repeat (repeat a section of a sequence x number of times)
@@ -52,13 +52,15 @@ Save script state to the Reaper project file.  At present, only the scale, octav
 * Presets for the Euclidean generator
 * Load/Save script state between Reaper projects (in progress...)
 * 'Shift' sequences left/right within item (wrapped) by grid length
-* Triplets
 * Loading of ZMod ReaScales
 
 ### Known Issues
 The scripts behaviour is undefined if the MIDI item is not exactly a multiple of the current grid size. If you see any weirdness, check the length of the item first and glue it if necessary.
 
-It does not like Ghost/Pooled MIDI items...
+It does not like Ghost/Pooled MIDI items, at all, you've been warned...
+
+### Disclaimer
+While I've done a fair bit of testing, if the script eats your homework I can't be held responsible. But, if you send me a nice bug report I'll try to fix asap. 👍 
 
 ### Credits
  * The GUI is a fork of [Eugen2771](https://github.com/EUGEN27771)'s superb Lua GUI Template for Reaper. 
