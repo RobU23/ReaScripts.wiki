@@ -57,10 +57,12 @@ Save script state to the Reaper project file.  At present, only the scale, octav
 ### Known Issues
 The scripts behaviour is undefined if the MIDI item is not exactly a multiple of the current grid size. If you see any weirdness, check the length of the item first and glue it if necessary.
 
-It does not like Ghost/Pooled MIDI items, at all, you've been warned...
+DANGER ! It does not like Ghost/Pooled MIDI items, at all. Reaper will hang - you have been warned!
 
 ### Disclaimer
-While I've done a fair bit of testing, if the script eats your homework I can't be held responsible. But, if you send me a nice bug report I'll try to fix asap. 👍 
+While I've done a fair bit of testing and use this in production a lot, it's highly unlikely to be bug-free but it's also highly unlikely that the script will eat your latest masterpiece (chances are it will throw an error and nothing more but see the note about Ghost/Pooled MIDI items above). Of course, you are sensible and save regularly and often anyways. :-)
+However, if the shit does hit the fan then please send me a nice bug report, and I'll try to fix asap. 👍  
+
 
 ### Credits
  * The GUI is a fork of [Eugen2771](https://github.com/EUGEN27771)'s superb Lua GUI Template for Reaper. 
