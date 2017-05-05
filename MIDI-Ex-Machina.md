@@ -76,7 +76,7 @@ However, if the shit does hit the fan then please send me a nice bug report, and
  * The GUI is a fork of [Eugen2771](https://github.com/EUGEN27771)'s superb Lua GUI Template for Reaper. 
  * The Persistence library is by [Gerhard Roethlin](https://the-color-black.net/blog/LuaTablePersistence)
  * The Bjorklund library is from https://codegists.com/snippet/lua/bjorklundlua_ptrv_lua
- * The Pickle table serialisation code is by [Steve Dekorte](http://lua-users.org/wiki/PickleTable) (updated for Lua 5.3 by RobU)
+ * The Pickle table serialisation code is by [Steve Dekorte](http://lua-users.org/wiki/PickleTable)
 
 ### Other Stuff
 
