@@ -78,6 +78,8 @@ However, if the shit does hit the fan then please send me a nice bug report, and
  * The Bjorklund library is from https://codegists.com/snippet/lua/bjorklundlua_ptrv_lua
  * The Pickle table serialisation code is by [Steve Dekorte](http://lua-users.org/wiki/PickleTable) (updated for Lua 5.3 by RobU)
 
-All other code copyright Rob Urquhart 2016, 2017
+### Other Stuff
 
-Licensed under the GPL version 3
+All other code, copyright Rob Urquhart 2016, 2017.  Licensed under the GPL version 3
+
+If you find any of this stuff useful, and would like to buy me a beer, the internets has the answer... [Beer Fund](https://www.paypal.me/RobUrquhart)
