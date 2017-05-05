@@ -1,7 +1,7 @@
 ### Description
 MIDI Ex Machina is a composition tool for the Reaper MIDI Editor.  Originally released as the MIDI Note Randomizer, the latest version has expanded the feature set and now includes a Euclidean sequence generator (Bjorklund algorithm), and a monophonic random sequence generator, as well as a cheezy rebrand...
 
-I wrote this primarily for my own needs, but if you like a little random with your riffs, it might be a useful, fun tool for you too.
+I wrote this primarily for my own needs, but if you like a little random with your riffs, you might find it useful.
 
 If you find any bugs, or have any suggestions for features please let me know.  If it's a bug then I'll try to fix it asap; If it's an FR, and it fits with the general philosophy of the thing, then I might try to incorporate it.
 
@@ -43,14 +43,17 @@ I highly recommend the [ReaPack](https://reapack.com/) method though.  It makes 
   * Sliders for number of Pulses, number of Slots, and sequence Rotation
   * Accent/Velocity randomization
   * Pass-thru to Note Randomizer
+* General
+  * Re-sizable interface
 
 ### Work In progress
 Save script state to the Reaper project file. Almost all script state is saved in the Reaper project file, meaning that closing and reopening the script between sessions will retain any changes to the settings.  Only the Note Length sliders in the sequencer are not saved and these will reset when changing grid size. It will be added shortly.
 
-That said, however, it's quite resilient, and you can switch between MIDI items without closing the script.
+That said, it's quite resilient, and you can switch between MIDI items without closing the script.
 
 ### Roadmap
 * Load/Save script state between Reaper projects.  (in progress...)
+* Reset script state to defaults
 * Sequence Repeat - non-destructively repeat a section of a sequence x number of times
 * 'Shift' sequences left/right within item (wrapped) by grid length
 * Note Randomizer Repeat (repeat a section of randomized notes x number of times)
@@ -76,4 +79,5 @@ However, if the shit does hit the fan then please send me a nice bug report, and
  * The Pickle table serialisation code is by [Steve Dekorte](http://lua-users.org/wiki/PickleTable) (updated for Lua 5.3 by RobU)
 
 All other code copyright Rob Urquhart 2016, 2017
+
 Licensed under the GPL version 3
