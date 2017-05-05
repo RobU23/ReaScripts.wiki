@@ -1,9 +1,11 @@
 ### Description
-MIDI Ex Machina is a composition tool for the Reaper MIDI Editor.  Originally released as the MIDI Note Randomizer, the latest version has expanded the feature set and now includes a Euclidean sequence generator (Bjorklund algorithm), and a monophonic randomizing sequence generator, as well as a cheezy rebrand...
+MIDI Ex Machina is a composition tool for the Reaper MIDI Editor.  Originally released as the MIDI Note Randomizer, the latest version has expanded the feature set and now includes a Euclidean sequence generator (Bjorklund algorithm), and a monophonic random sequence generator, as well as a cheezy rebrand...
 
-Written mainly for personal use, but I decided to release it into the wild in the hope that someone finds it useful.  If you find any bugs, or have any suggestions for features please let me know and, if it's the former I'll try to fix it, or if it's the latter and it fits with the general philosophy of the thing, then I might try to incorporate it.
+I wrote this primarily for my own needs, but if you like a little random with your riffs, it might be a useful, fun tool for you too.
 
-MIDI Note Randomizer has been retired, so if you used it then I'd advise switching to this shiny new version.  It implements all the old functionality, and adds some new major features.
+If you find any bugs, or have any suggestions for features please let me know.  If it's a bug then I'll try to fix it asap; If it's an FR, and it fits with the general philosophy of the thing, then I might try to incorporate it.
+
+MIDI Note Randomizer has been retired, so if you used it then I'd advise switching to this shiny new version.  It implements all the old functionality, and adds some some new bling.
 
 If you use [ReaPack](https://reapack.com/), the URL to import is: 
 
@@ -21,51 +23,57 @@ I highly recommend the [ReaPack](https://reapack.com/) method though.  It makes 
 
 ### Features
 * Note Randomizer
-  * Scale based randomisation (including chromatic)
-  * Scale note probability sliders
-  * Special 'Permute' scale for randomising only selected note values
+  * Scale based note randomization
+  * Per-note probability sliders
+  * Special 'Permute' scale for randomizing only selected note values
   * Force first note to scale root
-  * Randomise all or selected notes (even if using Permute)
-  * Octave doubler with probability slider
+  * Randomize all or selected notes, even if using Permute
+  * Octave doubling with probability slider
 * Sequencer
-  * Monophonic randomizing note generator
-  * Preferred grid size selector
-  * Grid size probability sliders
-  * Accent/Velocity randomisation
-  * Legato randomisation
+  * Monophonic random note generator
+  * Grid size selector
+  * Note length probability sliders
+  * Accent/Velocity randomization
+  * Legato randomization
   * Force first grid slot to contain a note
   * Pass-thru to Note Randomizer
 * Euclidean Generator
-  * Bjorklund algorithm
-  * Preferred grid size selector
-  * Slider for Pulses, Slots, and Rotation
-  * Accent/Velocity randomisation
+  * Euclidean sequence generator (Bjorklund algorithm)
+  * Grid size selector
+  * Sliders for number of Pulses, number of Slots, and sequence Rotation
+  * Accent/Velocity randomization
   * Pass-thru to Note Randomizer
 
 ### Work In progress
-Save script state to the Reaper project file.  At present, only the scale, octave, and key, the options for randomizer, sequencer, and euclidean generator, the note and euclidean sliders are saved within the project. Closing the script resets the sequencer, velocity, accent, and legato probability sliders back to the defaults.  However, it's quite resilient, and you can switch between MIDI items without closing the script. The remaining state saving will be added shortly.
+Save script state to the Reaper project file. Almost all script state is saved in the Reaper project file, meaning that closing and reopening the script between sessions will retain any changes to the settings.  Only the Note Length sliders in the sequencer are not saved and these will reset when changing grid size. It will be added shortly.
 
-### Planned features
-* Sequence Repeat (repeat a section of a sequence x number of times)
+That said, however, it's quite resilient, and you can switch between MIDI items without closing the script.
+
+### Roadmap
+* Load/Save script state between Reaper projects.  (in progress...)
+* Sequence Repeat - non-destructively repeat a section of a sequence x number of times
+* 'Shift' sequences left/right within item (wrapped) by grid length
 * Note Randomizer Repeat (repeat a section of randomized notes x number of times)
 * Arpeggiator (current scale - Up, Down, UpDown, DownUp)
-* Presets for the Euclidean generator
-* Load/Save script state between Reaper projects (in progress...)
-* 'Shift' sequences left/right within item (wrapped) by grid length
+* Presets for all sections
+* Custom user scales
 * Loading of ZMod ReaScales
 
 ### Known Issues
-The scripts behaviour is undefined if the MIDI item is not exactly a multiple of the current grid size. If you see any weirdness, check the length of the item first and glue it if necessary.
+The scripts behaviour is unpredictable if the MIDI item is not an exact multiple of the current grid size. If you experience any unexpected weirdness, check the length of the item first and glue it if necessary.
 
-DANGER ! It does not like Ghost/Pooled MIDI items, at all. Reaper will hang - you have been warned!
+### DANGER ! 
+It does not like Ghost/Pooled MIDI items, at all. Reaper will hang - you have been warned!
 
 ### Disclaimer
-While I've done a fair bit of testing and use this in production a lot, it's highly unlikely to be bug-free but it's also highly unlikely that the script will eat your latest masterpiece (chances are it will throw an error and nothing more but see the note about Ghost/Pooled MIDI items above). Of course, you are sensible and save regularly and often anyways. :-)
+While I've done a fair bit of testing and use this in production a lot, it's highly unlikely to be bug-free but it's also highly unlikely that it will eat your latest masterpiece (chances are it will throw an error and nothing more but see the note about Ghost/Pooled MIDI items above). Of course, you are sensible and save regularly and often anyways. :-)
 However, if the shit does hit the fan then please send me a nice bug report, and I'll try to fix asap. 👍  
-
 
 ### Credits
  * The GUI is a fork of [Eugen2771](https://github.com/EUGEN27771)'s superb Lua GUI Template for Reaper. 
- * Persistence library by [Gerhard Roethlin](https://the-color-black.net/blog/LuaTablePersistence)
- * Bjorklund library from https://codegists.com/snippet/lua/bjorklundlua_ptrv_lua
- * Pickle table serialisation by [Steve Dekorte](http://lua-users.org/wiki/PickleTable)
+ * The Persistence library is by [Gerhard Roethlin](https://the-color-black.net/blog/LuaTablePersistence)
+ * The Bjorklund library is from https://codegists.com/snippet/lua/bjorklundlua_ptrv_lua
+ * The Pickle table serialisation code is by [Steve Dekorte](http://lua-users.org/wiki/PickleTable) (updated for Lua 5.3 by RobU)
+
+All other code copyright Rob Urquhart 2016, 2017
+Licensed under the GPL version 3
