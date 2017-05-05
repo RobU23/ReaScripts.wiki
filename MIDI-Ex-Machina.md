@@ -82,4 +82,6 @@ However, if the shit does hit the fan then please send me a nice bug report, and
 
 All other code, copyright Rob Urquhart 2016, 2017.  Licensed under the GPL version 3
 
-If you find any of this stuff useful, and would like to buy me a beer, the internets has the answer... [Beer Fund](https://www.paypal.me/RobUrquhart)
+If you find this script useful, and would like to buy me a beer then the internets has the answer... [Beer Donation](https://www.paypal.me/RobUrquhart)
+
+Cheers - RobU
