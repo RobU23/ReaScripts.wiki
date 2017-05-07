@@ -45,11 +45,7 @@ I highly recommend the [ReaPack](https://reapack.com/) method though.  It makes 
   * Pass-thru to Note Randomizer
 * General
   * Re-sizable interface
-
-### Work In progress
-Save script state to the Reaper project file. Almost all script state is saved in the Reaper project file, meaning that closing and reopening the script between sessions will retain any changes to the settings.  Only the Note Length sliders in the sequencer are not saved and these will reset when changing grid size. It will be added shortly.
-
-That said, it's quite resilient, and you can switch between MIDI items without closing the script.
+  * Saves all script state with the Reaper project file
 
 ### Roadmap
 * Load/Save script state between Reaper projects.  (in progress...)
@@ -80,7 +76,7 @@ However, if the shit does hit the fan then please send me a nice bug report, and
 
 ### Other Stuff
 
-All other code, copyright Rob Urquhart 2016, 2017.  Licensed under the GPL version 3
+All other code, copyright RobU 2016, 2017.  Licensed under the GPL version 3
 
 If you find this script useful, and would like to buy me a beer then the internets has the answer... [Beer Donation](https://www.paypal.me/RobUrquhart)
 
