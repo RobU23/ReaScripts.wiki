@@ -15,6 +15,7 @@ I highly recommend the [ReaPack](https://reapack.com/) method though.  It makes 
 
 ### Screenshots
 ![Note Randomiser](http://stash.reaper.fm/30594/Note%20Randomiser%20-%20RobU%20_%20MIDI%20Ex%20Machina%20-%20v1.2.1.png)
+
 ![Sequence Generator](http://stash.reaper.fm/30595/Sequencer%20-%20RobU%20_%20MIDI%20Ex%20Machina%20-%20v1.2.1.png)
 
 ![Euclidean Generator](http://stash.reaper.fm/30596/Euclidean%20Generator%20-%20RobU%20_%20MIDI%20Ex%20Machina%20-%20v1.2.1.png)
@@ -46,17 +47,17 @@ I highly recommend the [ReaPack](https://reapack.com/) method though.  It makes 
   * Saves all script state with the Reaper project file
 
 ### Roadmap
-There is one, of sorts. See the [Project Page](https://github.com/RobU23/ReaScripts/projects/2), or [Issue Tracker](https://github.com/RobU23/ReaScripts/issues) for planned features. If you have any suggestions for features please let me know, and it fits with the general philosophy of the thing, then I might try to incorporate it.
+There is one, of sorts. See the [Project Page](https://github.com/RobU23/ReaScripts/projects/2), or the [Issue Tracker](https://github.com/RobU23/ReaScripts/issues) for planned features. If you have any suggestions for features please let me know, and it fits with the general philosophy of the thing, then I might try to incorporate it.
 
 ### Known Issues
-The scripts behaviour is unpredictable if the MIDI item is not an exact multiple of the current grid size. If you experience any unexpected weirdness, check the length of the item first and glue it if necessary.
+The script's behaviour is unpredictable if the MIDI item is not an exact multiple of the current grid size. If you experience any unexpected weirdness, check the length of the item first and glue it if necessary.
 
 ### DANGER ! 
 It does not like Ghost/Pooled MIDI items, at all. Reaper will hang - you have been warned!
 
-### Disclaimer
-While I've done a fair bit of testing and use this in production a lot, it's highly unlikely to be bug-free but it's also highly unlikely that it will eat your latest masterpiece (chances are it will throw an error and nothing more but see the note about Ghost/Pooled MIDI items above). Of course, you are sensible and save regularly and often anyways. :-)
-However, if the shit does hit the fan then please file a report on the [Issue Tracker](https://github.com/RobU23/ReaScripts/issues), and I'll try to fix asap. 👍  
+### Disclaimer, bugs, etc...
+While I've done a fair bit of testing and use this in production a lot, it's _highly unlikely_ to be bug-free but it's also highly unlikely that it will eat your latest masterpiece (chances are it will throw an error and nothing more but see the note about Ghost/Pooled MIDI items above). Of course, you are sensible and save regularly and often anyways. :-)
+However, if the shit does hit the fan then please file a bug report on the [Issue Tracker](https://github.com/RobU23/ReaScripts/issues), and I'll try to fix asap. 👍  
 
 
 ### Credits
