@@ -3,8 +3,6 @@ MIDI Ex Machina is a composition tool for the Reaper MIDI Editor.  Originally re
 
 I wrote this primarily for my own needs, but if you like a little random with your riffs, you might find it useful.
 
-If you find any bugs, or have any suggestions for features please let me know.  If it's a bug then I'll try to fix it asap; If it's an FR, and it fits with the general philosophy of the thing, then I might try to incorporate it.
-
 MIDI Note Randomiser has been retired, so if you used it then I'd advise switching to this shiny new version.  It implements all the old functionality, and adds some some new bling.
 
 If you use [ReaPack](https://reapack.com/), the URL to import is: 
@@ -48,15 +46,7 @@ I highly recommend the [ReaPack](https://reapack.com/) method though.  It makes 
   * Saves all script state with the Reaper project file
 
 ### Roadmap
-* Load/Save script state between Reaper projects.  (in progress...)
-* Reset script state to defaults
-* Sequence Repeat - non-destructively repeat a section of a sequence x number of times
-* 'Shift' sequences left/right within item (wrapped) by grid length
-* Note Randomiser Repeat (repeat a section of randomised notes x number of times)
-* Arpeggiator (current scale - Up, Down, UpDown, DownUp)
-* Presets for all sections
-* Custom user scales
-* Loading of ZMod ReaScales
+There is one, of sorts. See the [Project Page](https://github.com/RobU23/ReaScripts/projects/2), or [Issue Tracker](https://github.com/RobU23/ReaScripts/issues) for planned features. If you have any suggestions for features please let me know, and it fits with the general philosophy of the thing, then I might try to incorporate it.
 
 ### Known Issues
 The scripts behaviour is unpredictable if the MIDI item is not an exact multiple of the current grid size. If you experience any unexpected weirdness, check the length of the item first and glue it if necessary.
@@ -66,7 +56,8 @@ It does not like Ghost/Pooled MIDI items, at all. Reaper will hang - you have be
 
 ### Disclaimer
 While I've done a fair bit of testing and use this in production a lot, it's highly unlikely to be bug-free but it's also highly unlikely that it will eat your latest masterpiece (chances are it will throw an error and nothing more but see the note about Ghost/Pooled MIDI items above). Of course, you are sensible and save regularly and often anyways. :-)
-However, if the shit does hit the fan then please send me a nice bug report, and I'll try to fix asap. 👍  
+However, if the shit does hit the fan then please file a report on the [Issue Tracker](https://github.com/RobU23/ReaScripts/issues), and I'll try to fix asap. 👍  
+
 
 ### Credits
  * The GUI is a fork of [Eugen2771](https://github.com/EUGEN27771)'s superb Lua GUI Template for Reaper. 
