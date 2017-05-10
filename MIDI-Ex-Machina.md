@@ -7,9 +7,9 @@ MIDI Note Randomiser has been retired, so if you used it then I'd advise switchi
 
 If you use [ReaPack](https://reapack.com/), the URL to import is: 
 
-`   https://github.com/RobU23/ReaScripts/raw/release/index.xml `
+`   https://github.com/RobU23/ReaScripts/raw/master/index.xml `
 
-If for some reason you decide not to use ReaPack; Go to this repository's 'Release' branch, download all files, copy them to your scripts directory, and then Load 'RobU - MIDI Ex Machina.lua' from the Action List in the MIDI Editor.  
+If for some reason you decide not to use ReaPack; Go to the repository's 'master' branch, download all files, copy them to your scripts directory, and then Load 'RobU - MIDI Ex Machina.lua' from the Action List in the MIDI Editor.  
 
 I highly recommend the [ReaPack](https://reapack.com/) method though.  It makes script management easy, you're always up to date with the latest script versions, and there are a ridiculous amount of fantastic scripts available.
 
