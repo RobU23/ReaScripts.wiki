@@ -32,6 +32,7 @@ I highly recommend the [ReaPack](https://reapack.com/) method though.  It makes 
   * Monophonic random note generator
   * Grid size selector
   * Note length probability sliders
+  * Shift notes left or right by grid size
   * Accent/Velocity randomising
   * Legato randomising
   * Force first grid slot to contain a note
