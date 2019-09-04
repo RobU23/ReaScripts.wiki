@@ -13,6 +13,9 @@ If for some reason you decide not to use ReaPack; Go to the repository's 'master
 
 I highly recommend the [ReaPack](https://reapack.com/) method though.  It makes script management easy, you're always up to date with the latest version, and there are a ridiculous amount of fantastic scripts available.
 
+### Dependencies
+[SWS Extensions](http://sws-extension.org/)
+
 ### Screenshots
 ![Note Randomiser](http://stash.reaper.fm/30594/Note%20Randomiser%20-%20RobU%20_%20MIDI%20Ex%20Machina%20-%20v1.2.1.png)
 
