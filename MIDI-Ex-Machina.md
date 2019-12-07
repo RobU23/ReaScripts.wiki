@@ -72,7 +72,7 @@ However, if the shit does hit the fan then please file a bug report on the [Issu
 
 ### Other Stuff
 
-All other code, copyright RobU 2016, 2017.  Licensed under the GPL version 3
+All other code, copyright RobU 2016, 2017, 2018, 2019.  Licensed under the GPL version 3
 
 If you find this script useful, and would like to buy me a beer then the internets has the answer... [Beer Donation](https://www.paypal.me/RobUrquhart)
 
