@@ -5,6 +5,7 @@ I wrote this primarily for my own needs, but if you like a little random with yo
 
 MIDI Note Randomiser has been retired, so if you used it then I'd advise switching to this shiny new version.  It implements all the old functionality, and adds some some new bling.
 
+### Installation
 If you use [ReaPack](https://reapack.com/), the URL to import is: 
 
 `   https://github.com/RobU23/ReaScripts/raw/master/index.xml `
@@ -15,6 +16,9 @@ I highly recommend the [ReaPack](https://reapack.com/) method though.  It makes 
 
 ### Dependencies
 [SWS Extensions](http://sws-extension.org/)
+
+### Recommended Midi Editor Preferences
+For a better MXM experience, please see [this forum post](https://forum.cockos.com/showpost.php?p=2212815&postcount=88)
 
 ### Screenshots
 ![Note Randomiser](http://stash.reaper.fm/30594/Note%20Randomiser%20-%20RobU%20_%20MIDI%20Ex%20Machina%20-%20v1.2.1.png)
