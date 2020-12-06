@@ -1,5 +1,5 @@
 ### Description
-MIDI Ex Machina is a composition tool for the Reaper MIDI Editor.  Originally released as the MIDI Note Randomiser, the latest version has expanded the feature set and now includes a Euclidean sequence generator (Bjorklund algorithm), and a monophonic random sequence generator, as well as a cheezy rebrand...
+MIDI Ex Machina is a composition tool for the Reaper MIDI Editor.  Originally released as the MIDI Note Randomiser, the latest version has expanded the feature set and now includes a Euclidean sequence generator (Bjorklund algorithm), and a monophonic random sequence generator, as well as a cheezy rebrand.
 
 I wrote this primarily for my own needs, but if you like a little random with your riffs, you might find it useful.
 
@@ -76,7 +76,7 @@ However, if the shit does hit the fan then please file a bug report on the [Issu
 
 ### Other Stuff
 
-All other code, copyright RobU 2016, 2017, 2018, 2019.  Licensed under the GPL version 3
+All other code, copyright RobU 2016, 2017, 2018, 2019, 2020.  Licensed under the GPL version 3
 
 If you find this script useful, and would like to buy me a beer then the internets has the answer... [Beer Donation](https://www.paypal.me/RobUrquhart)
 
