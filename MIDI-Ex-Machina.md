@@ -1,9 +1,14 @@
 ### Description
+
+*Please note that this version of MeX is no longer being developed. Bugs may get fixed, but no new features will be added*
+
+*A rewrite has been in progress for a while, I wouldn't hold your breath, but maybe some day...  :)* 
+
 MIDI Ex Machina is a composition tool for the Reaper MIDI Editor.  Originally released as the MIDI Note Randomiser, the latest version has expanded the feature set and now includes a Euclidean sequence generator (Bjorklund algorithm), and a monophonic random sequence generator, as well as a cheezy rebrand.
 
 I wrote this primarily for my own needs, but if you like a little random with your riffs, you might find it useful.
 
-MIDI Note Randomiser has been retired, so if you used it then I'd advise switching to this shiny new version.  It implements all the old functionality, and adds some some new bling.
+MIDI Note Randomiser has been retired, so if you used it then ~~I'd advise switching to this shiny new~~ you could use this newer but still somewhat crufty ageing version.  It implements all the old functionality, has a bunch of additional features.
 
 ### Installation
 If you use [ReaPack](https://reapack.com/), the URL to import is: 
@@ -76,8 +81,6 @@ However, if the shit does hit the fan then please file a bug report on the [Issu
 
 ### Other Stuff
 
-All other code, copyright RobU 2016, 2017, 2018, 2019, 2020.  Licensed under the GPL version 3
+All other code, copyright RobU 2016-2025.  Licensed under the GPL version 3
 
-If you find this script useful, and would like to buy me a beer then the internets has the answer... [Beer Donation](https://www.paypal.me/RobUrquhart)
-
-Cheers - RobU
+Cheers
